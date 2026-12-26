@@ -1,16 +1,15 @@
-## Hi there 👋
+# HATİCE SARAÇ 
+Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği 1.sınıf öğrencisiyim.
+Akademik temelimi oluştururken yazılım geliştirme, otonom, sistemler ve savunma sanayii teknolojileri üzerine odaklanıyorum. Güncel mühendislik araçlarını ve simülasyon ortamlarını öğrenerek teorik bilgiyi pratiğe dökmeye çalışıyorum.
+## Çalışma ve Öğrenme Alanları 
+* *Programlama ve Web:* Python, HTML, JavaScript
+  
+## Mevcut Çalışmalar
 
-<!--
-**Haticesarac07/Haticesarac07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Bursa Uludağ Yazılım Topluluğu bünyesindeki  Gökbörü Teknofest takımıı üyesi olarak çalışmalarımı yürütüyorum.
+* Ders ve laboratuvar kapsamında geliştirilen temel algoritma ve web uygulamalarını bu hesapta düzenleyerek paylaşıyorum.
+## İletişim 
+* *E-posta:*
+  [032690058@ogr.uludag.edu.tr]
+  *Linkedln:*
+[https://www.linkedin.com/in/hatice-sara%C3%A7-918a61458?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
