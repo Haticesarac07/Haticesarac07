@@ -6,10 +6,11 @@ Akademik temelimi oluştururken yazılım geliştirme, otonom, sistemler ve savu
   
 ## Mevcut Çalışmalar
 
-* Bursa Uludağ Yazılım Topluluğu bünyesindeki  Gökbörü Teknofest takımıı üyesi olarak çalışmalarımı yürütüyorum.
+* Bursa Uludağ Yazılım Topluluğu bünyesindeki  Gökbörü Teknofest takımı üyesi olarak çalışmalarımı yürütüyorum.
 * Ders ve laboratuvar kapsamında geliştirilen temel algoritma ve web uygulamalarını bu hesapta düzenleyerek paylaşıyorum.
 ## İletişim 
 * *E-posta:*
   [032690058@ogr.uludag.edu.tr]
+  
   *Linkedln:*
 [https://www.linkedin.com/in/hatice-sara%C3%A7-918a61458?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
